@@ -1,0 +1,23 @@
+label {
+  color: yellow;
+}
+button {
+  background-color: green;
+  padding: 10px;
+  border-radius: 20px;
+}
+input {
+  border-radius: 20px;
+  padding: 10px;
+}
+div {
+  border-radius: 20px;
+  background-color: black;
+}
+iframe {
+  margin: 0auto;
+}
+h1 {
+  background-color: antiquewhite;
+  text-align: center;
+}
